@@ -1,0 +1,2 @@
+gene,strain,promoter_name,tss_position,mapping_method,reference,used_to_derive_consensus,held_out_for_validation
+cry1Aa,NOT_RECORDED,BtI,NOT_RECORDED,NOT_RECORDED,"Agaisse & Lereclus 1995, J Bacteriol 177:6027-6032 (nguon duoc trich trong config/sigma_motifs.tsv)",khong_boi_de_tai__xem_README,no

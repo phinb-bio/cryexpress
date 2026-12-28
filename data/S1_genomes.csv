@@ -1,0 +1,21 @@
+strain,species_serovar,assembly_accession,assembly_level,source_db,download_date,crystal_phenotype,n_loci,n_crystal_forming_loci,best_locus_score
+HD-1 (kurstaki),Bacillus thuringiensis,GCF_000717535.1,NOT_RECORDED,ncbi,2026-11-13,1,9,5,95.83
+HD-73 (kurstaki),Bacillus thuringiensis,GCF_000338755.1,NOT_RECORDED,ncbi,2026-11-13,1,2,1,92.74
+YBT-1520 (kurstaki),Bacillus thuringiensis,GCF_000747545.1,NOT_RECORDED,ncbi,2026-11-13,1,8,5,95.83
+CT-43 (chinensis),Bacillus thuringiensis,GCF_000193355.1,NOT_RECORDED,ncbi,2026-11-13,1,8,4,100.0
+YBT-020 (finitimus),Bacillus thuringiensis,GCF_000190515.1,NOT_RECORDED,ncbi,2026-11-13,1,8,6,73.29
+israelensis,Bacillus thuringiensis,GCF_003445395.2,NOT_RECORDED,ncbi,2026-11-13,1,12,9,93.08
+tenebrionis,Bacillus thuringiensis,GCF_027627725.1,NOT_RECORDED,ncbi,2026-11-13,1,11,1,80.74
+4AA1 (morrisoni),Bacillus thuringiensis,GCF_022810725.1,NOT_RECORDED,ncbi,2026-11-13,1,9,1,78.37
+galleriae,Bacillus thuringiensis,GCF_000803665.1,NOT_RECORDED,ncbi,2026-11-13,1,10,6,95.83
+IS5056 (thuringiensis),Bacillus thuringiensis,GCF_000341665.1,NOT_RECORDED,ncbi,2026-11-13,1,13,5,100.0
+alesti,Bacillus thuringiensis,GCF_001640965.1,NOT_RECORDED,ncbi,2026-11-13,1,10,6,89.64
+tolworthi,Bacillus thuringiensis,GCF_001548175.1,NOT_RECORDED,ncbi,2026-11-13,1,6,2,94.33
+BMB171,Bacillus thuringiensis,GCF_000092165.1,NOT_RECORDED,ncbi,2026-11-13,0,1,0,42.0
+Bt407,Bacillus thuringiensis,GCF_000306745.1,NOT_RECORDED,ncbi,2026-11-13,0,2,0,81.6
+97-27 (konkukian),Bacillus thuringiensis,GCF_000008505.1,NOT_RECORDED,ncbi,2026-11-13,0,1,0,72.81
+ATCC 14579,Bacillus cereus,GCF_000007825.1,NOT_RECORDED,ncbi,2026-11-13,0,1,0,82.03
+ATCC 10987,Bacillus cereus,GCF_000008005.1,NOT_RECORDED,ncbi,2026-11-13,0,1,0,73.52
+Ames Ancestor,Bacillus anthracis,GCF_000008445.1,NOT_RECORDED,ncbi,2026-11-13,0,2,0,73.24
+NVH 391-like,Bacillus cytotoxicus,GCF_017909435.1,NOT_RECORDED,ncbi,2026-11-13,0,0,0,0
+GR007,Bacillus thuringiensis,GCF_018885365.1,NOT_RECORDED,ncbi,2026-11-13,1,18,10,92.74
