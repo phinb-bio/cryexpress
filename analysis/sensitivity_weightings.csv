@@ -1,0 +1,15 @@
+weighting,pooled,Bt_GR007,Bt_israelensis
+shipped weights,0.9143,1.0,0.6667
+equal weights,0.8714,1.0,0.5
+without orf,0.8714,1.0,0.6667
+without promoter,0.7071,0.875,0.4167
+without regulator,0.9143,1.0,0.6667
+without sd,0.9571,1.0,0.8333
+without terminator,0.9143,1.0,0.6667
+without helper,0.8714,0.9583,0.8333
+orf alone (n=19),0.6,0.6667,0.5
+promoter alone (n=19),0.8857,0.9583,0.9167
+regulator alone (n=19),0.5,0.5,0.5
+sd alone (n=19),0.5571,0.625,0.5
+terminator alone (n=19),0.5,0.5,0.5
+helper alone (n=4),0.75,,0.5

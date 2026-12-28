@@ -1,0 +1,12 @@
+statistic,value
+n_draws,5000.0
+min,0.6143
+p2.5,0.6857
+p25,0.8
+median,0.8571
+p75,0.8857
+p97.5,0.9429
+max,0.9714
+mean,0.8429
+fraction >= 0.80,0.7754
+fraction >= shipped,0.1842
