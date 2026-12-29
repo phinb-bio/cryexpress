@@ -18,6 +18,7 @@ Supplementary data and sensitivity analysis for:
 | `data/S5_software_params.csv` | Software versions, thresholds, window sizes and the random seed |
 | `data/S6_components_thresholds.csv` | The six score components, the scoring function and the classification thresholds |
 | `data/S7_cpcr_boxes.csv` | CpcR box occurrence by protein family |
+| `data/S8_weight_sensitivity.csv` | Sensitivity of the pooled AUC to the component weights, as reported in Table S8 |
 | `analysis/weight_sensitivity.py` | Weight sensitivity analysis (see below) |
 | `analysis/sensitivity_weightings.csv` | AUC under alternative weightings |
 | `analysis/sensitivity_dirichlet.csv` | AUC distribution over 5000 random weightings |
