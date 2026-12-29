@@ -1,38 +1,38 @@
 step,tool,version,parameter,value
-01_fetch_genomes,ncbi-datasets-cli,18.41.1,ngay tai bo gen,2026-11-13
+01_fetch_genomes,ncbi-datasets-cli,18.41.1,genome download date,2026-11-13
 01_fetch_genomes,ncbi-datasets-cli,18.41.1,assembly_level,NOT_RECORDED
-02_call_genes,Prodigal,"V2.6.3: February, 2016",che do goi ORF,-p meta
-02_call_genes,Prodigal,"V2.6.3: February, 2016",co khac,-q -f gff
+02_call_genes,Prodigal,"V2.6.3: February, 2016",ORF calling mode,-p meta
+02_call_genes,Prodigal,"V2.6.3: February, 2016",other flags,-q -f gff
 03_find_toxin_loci,BLAST+ blastp,2.17.0+,TOXIN_MAX_EVALUE,1e-20
 03_find_toxin_loci,BLAST+ blastp,2.17.0+,TOXIN_MIN_IDENT,35.0
 03_find_toxin_loci,BLAST+ blastp,2.17.0+,TOXIN_MIN_QCOV,40.0
-03_find_toxin_loci,DIAMOND,2.2.9,nguong dung chung voi blastp,"E<=1e-20, ident>=35.0, qcov>=40.0"
-03_find_toxin_loci,CryExpress refine_start() trong scripts/py/extract_context.py,cryexpress 1.0.0,max_shift_codons,60
+03_find_toxin_loci,DIAMOND,2.2.9,thresholds shared with blastp,"E<=1e-20, ident>=35.0, qcov>=40.0"
+03_find_toxin_loci,CryExpress refine_start() in scripts/py/extract_context.py,cryexpress 1.0.0,max_shift_codons,60
 03_find_toxin_loci,CryExpress refine_start(),cryexpress 1.0.0,tol_codons,2
-03_find_toxin_loci,CryExpress refine_start(),cryexpress 1.0.0,codon khoi dau chap nhan,"ATG,GTG,TTG"
+03_find_toxin_loci,CryExpress refine_start(),cryexpress 1.0.0,accepted start codons,"ATG,GTG,TTG"
 03_find_toxin_loci,CryExpress,cryexpress 1.0.0,ORF_MIN_LEN_RATIO,0.85
 04_extract_context,CryExpress,cryexpress 1.0.0,UPSTREAM_LEN,600
 04_extract_context,CryExpress,cryexpress 1.0.0,DOWNSTREAM_LEN,400
 04_extract_context,CryExpress,cryexpress 1.0.0,OPERON_MAX_GAP,200
-05_score_loci,CryExpress find_sd() trong scripts/py/motifs.py,cryexpress 1.0.0,cua so RBS so voi codon khoi dau,-20 .. -4
-05_score_loci,CryExpress find_sd(),cryexpress 1.0.0,min_len bat cap SD,4
-05_score_loci,CryExpress find_sd(),cryexpress 1.0.0,trinh tu anti-SD,CCTCCTTTCT
-05_score_loci,CryExpress find_stab_sd(),cryexpress 1.0.0,cua so STAB-SD,-180 .. -25
+05_score_loci,CryExpress find_sd() in scripts/py/motifs.py,cryexpress 1.0.0,RBS window relative to the start codon,-20 .. -4
+05_score_loci,CryExpress find_sd(),cryexpress 1.0.0,SD pairing min_len,4
+05_score_loci,CryExpress find_sd(),cryexpress 1.0.0,anti-SD sequence,CCTCCTTTCT
+05_score_loci,CryExpress find_stab_sd(),cryexpress 1.0.0,STAB-SD window,-180 .. -25
 05_score_loci,CryExpress promoter_empirical(),cryexpress 1.0.0,PROMOTER_CALIB,empirical
 05_score_loci,CryExpress promoter_empirical(),cryexpress 1.0.0,PROMOTER_NULL_N,500
 05_score_loci,CryExpress promoter_empirical(),cryexpress 1.0.0,PROMOTER_NULL_SEED,20261114
-05_score_loci,CryExpress markov1_shuffle(),cryexpress 1.0.0,mo hinh nen,"chuoi Markov bac 1, bao toan tan so dinucleotide"
+05_score_loci,CryExpress markov1_shuffle(),cryexpress 1.0.0,background model,"first-order Markov chain preserving dinucleotide frequency"
 05_score_loci,CryExpress,cryexpress 1.0.0,PROMOTER_MIN_SCORE,6.0
 05_score_loci,ViennaRNA RNAfold,2.8.0,HAIRPIN_MAX_DG,-8.0
-06_score_regulators,HMMER,3.4 (Aug 2023),tham so dong lenh,NOT_RECORDED
+06_score_regulators,HMMER,3.4 (Aug 2023),command-line parameters,NOT_RECORDED
 06_score_regulators,CryExpress,cryexpress 1.0.0,ALT_ROUTE_SCORE,0.80
 06_score_regulators,CryExpress,cryexpress 1.0.0,ROUTE_SPO_MIN,0.50
-00_fetch_db,BPPRC toxin_ref.faa,NOT_RECORDED,so trinh tu,1070
-00_fetch_db,BPPRC toxin_ref.faa,NOT_RECORDED,ngay tai,NOT_RECORDED
-moi_truong,Python,3.11.18,-,not_applicable
-moi_truong,R,NOT_RECORDED,rang buoc trong envs/cryexpress_r.yml,r-base>=4.3
-moi_truong,pandas,NOT_RECORDED,rang buoc trong envs/cryexpress.yml,pandas>=2.0
-moi_truong,biopython,NOT_RECORDED,rang buoc trong envs/cryexpress.yml,biopython>=1.83
-moi_truong,he dieu hanh,NOT_RECORDED,-,NOT_RECORDED
-moi_truong,kho ma nguon,NOT_RECORDED,duong dan cong bo,NOT_RECORDED
-moi_truong,CryExpress,1.0.0,ngay chay ghi trong tool_versions.txt,2026-12-19 17:12:06
+00_fetch_db,BPPRC toxin_ref.faa,NOT_RECORDED,number of sequences,1070
+00_fetch_db,BPPRC toxin_ref.faa,NOT_RECORDED,download date,NOT_RECORDED
+environment,Python,3.11.18,-,not_applicable
+environment,R,NOT_RECORDED,constraint in envs/cryexpress_r.yml,r-base>=4.3
+environment,pandas,NOT_RECORDED,constraint in envs/cryexpress.yml,pandas>=2.0
+environment,biopython,NOT_RECORDED,constraint in envs/cryexpress.yml,biopython>=1.83
+environment,operating system,NOT_RECORDED,-,NOT_RECORDED
+environment,source code repository,NOT_RECORDED,published URL,https://github.com/phinb-bio/cryexpress
+environment,CryExpress,1.0.0,run date recorded in tool_versions.txt,2026-12-19 17:12:06

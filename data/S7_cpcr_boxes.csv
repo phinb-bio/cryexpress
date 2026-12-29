@@ -1,4 +1,4 @@
-protein_family,n_loci,n_with_box,percent_with_box
+family,n_loci,n_with_box,percent_with_box
 Spp1A,22,14,63.6
 Cry1A,15,1,6.7
 Cry2A,12,1,8.3

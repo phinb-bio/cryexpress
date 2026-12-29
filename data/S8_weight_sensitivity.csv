@@ -1,0 +1,27 @@
+Weighting,Pooled AUC,AUC GR007,AUC israelensis
+shipped weights,0.9143,1,0.6667
+equal weights,0.8714,1,0.5
+without orf,0.8714,1,0.6667
+without promoter,0.7071,0.875,0.4167
+without regulator,0.9143,1,0.6667
+without sd,0.9571,1,0.8333
+without terminator,0.9143,1,0.6667
+without helper,0.8714,0.9583,0.8333
+orf alone (n=19),0.6,0.6667,0.5
+promoter alone (n=19),0.8857,0.9583,0.9167
+regulator alone (n=19),0.5,0.5,0.5
+sd alone (n=19),0.5571,0.625,0.5
+terminator alone (n=19),0.5,0.5,0.5
+helper alone (n=4),0.75,,0.5
+"DIRICHLET SAMPLING OVER THE WEIGHT SIMPLEX (5000 draws, seed 20261114)",,,
+Number of random weight vectors,5000,,
+Minimum AUC,0.6143,,
+2.5th percentile,0.6857,,
+25th percentile,0.8,,
+Median AUC,0.8571,,
+75th percentile,0.8857,,
+97.5th percentile,0.9429,,
+Maximum AUC,0.9714,,
+Mean AUC,0.8429,,
+Fraction of weightings with AUC ≥ 0.80,0.7754,,
+Fraction matching or beating the shipped weights,0.1842,,
